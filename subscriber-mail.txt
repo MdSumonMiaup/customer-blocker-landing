@@ -1,0 +1,3 @@
+# Subscriber List — Customer Blocker for WooCommerce
+# Format: EMAIL | DATE TIME (UTC) | IP
+# ----------------------------------------------
